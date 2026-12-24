@@ -1,0 +1,14 @@
+spring.application.name=employee
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/employee
+spring.datasource.username=postgres
+spring.datasource.password=CHANGE_ME
+
+spring.jpa.hibernate.ddl-auto=none
+
+spring.sql.init.mode=always
+
+logging.level.com.ems.employee=INFO
+
+jwt.secret=CHANGE_ME
+
